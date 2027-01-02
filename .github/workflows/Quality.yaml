@@ -1,20 +1,20 @@
+# Quality control repository variables:
+#
+# PERFORM_LINTING [yes/no] - enable/disable linting (default: yes)
+# PERFORM_TESTING [yes/no] - enable/disable testing (default: yes)
+
 name: Quality
 
 on:
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: [ main ]
   pull_request:
-    branches: [main]
-
-permissions:
-  contents: read
+    branches: [ main ]
 
 jobs:
   Quality:
     uses: gesslar/Maint/.github/workflows/Quality.yaml@main
     secrets: inherit
-    with:
-      package_manager: "auto"
-      perform_linting: "${{ vars.PERFORM_LINTING || 'yes' }}"
-      perform_testing: "${{ vars.PERFORM_TESTING || 'yes' }}"
+    permissions:
+      contents: read

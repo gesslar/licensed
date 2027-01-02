@@ -1,10 +1,11 @@
+import * as TK from "@gesslar/toolkit";
 /**
  * Cleans a repository URL to a normalized HTTPS form.
  *
  * @param {string|null|undefined} raw - The raw repository URL.
  * @returns {string|null} The cleaned URL or null.
  */
-export function cleanUrl(raw: string | null | undefined): string | null;
+export declare function cleanUrl(raw: string | null | undefined): string | null;
 /**
  * Queries npm registry for a dependency's license and repository URL.
  *
@@ -12,7 +13,7 @@ export function cleanUrl(raw: string | null | undefined): string | null;
  * @returns {Promise<{name: string, license: string, repo: string|null}>}
  *   The dependency info.
  */
-export function npmView(dep: string): Promise<{
+export declare function npmView(dep: string): Promise<{
     name: string;
     license: string;
     repo: string | null;
@@ -28,7 +29,7 @@ export function npmView(dep: string): Promise<{
  *   options.depResults - Dependency info results.
  * @returns {string} The formatted markdown string.
  */
-export function buildLicenseSection({ name, license, licenseFile, depResults }: {
+export declare function buildLicenseSection({ name, license, licenseFile, depResults }: {
     name: string | undefined;
     license: string | undefined;
     licenseFile: string | undefined;
@@ -48,7 +49,7 @@ export function buildLicenseSection({ name, license, licenseFile, depResults }: 
  *   dependencies: Array<{name: string, license: string,
  *   repo: string|null}>}>} Structured license data.
  */
-export function licensed(jsonFile: TK.FileObject): Promise<{
+export declare function licensed(jsonFile: TK.FileObject): Promise<{
     name: string | null;
     license: string | null;
     licenseFile: string | null;
@@ -59,5 +60,4 @@ export function licensed(jsonFile: TK.FileObject): Promise<{
         repo: string | null;
     }>;
 }>;
-import * as TK from "@gesslar/toolkit";
 //# sourceMappingURL=lib.d.ts.map
