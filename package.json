@@ -29,12 +29,12 @@
     "major": "npm version major"
   },
   "dependencies": {
-    "@gesslar/toolkit": "^6.0.3"
+    "@gesslar/toolkit": "^6.0.6"
   },
   "devDependencies": {
-    "@gesslar/uglier": "^2.4.0",
-    "eslint": "^10.2.0",
-    "typescript": "^7.0.2"
+    "@gesslar/uglier": "^2.4.2",
+    "eslint": "^10.17.0",
+    "typescript": "^7.1.2"
   },
   "engines": {
     "node": ">=v24.13.0"
@@ -52,7 +52,9 @@
     }
   },
   "bin": "./src/cli.js",
-  "allowScripts": {
-    "@gesslar/toolkit@6.0.4": true
+  "overrides": {
+    "eslint-plugin-jsdoc": {
+      "typescript": "^6.0.3"
+    }
   }
 }
